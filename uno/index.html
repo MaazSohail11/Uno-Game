@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UNO Game - 2 Player</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <div id="confetti-container"></div>
+  <header>
+    <h1>UNO - 2 Player Game</h1>
+    <button id="howToPlayBtn">How to Play</button>
+  </header>
+  <main>
+    <div class="game-container">
+      <div id="gameBoard">
+        <section id="player2" class="player-section">
+          <h2>Player 2</h2>
+          <div class="hand" id="hand2"></div>
+        </section>
+        <section id="centerBoard">
+          <div id="turnIndicator">Player 1's Turn</div>
+          <div id="discardPile" class="pile"></div>
+          <div id="drawDeck" class="pile"></div>
+          <div id="actionButtons">
+            <button id="drawBtn">Draw</button>
+            <button id="playBtn">Play Selected</button>
+            <button id="sortBtn">Sort Hand</button>
+          </div>
+        </section>
+        <section id="player1" class="player-section">
+          <h2>Player 1</h2>
+          <div class="hand" id="hand1"></div>
+        </section>
+      </div>
+      
+      <div id="aiAssistant" class="ai-assistant">
+        <h3>AI Controls</h3>
+        <div class="ai-controls">
+          <div class="ai-mode">
+            <label>
+              <input type="checkbox" id="aiAssistantToggle"> AI Assistant
+            </label>
+            <label>
+              <input type="checkbox" id="aiOpponentToggle"> AI Opponent
+            </label>
+          </div>
+          <select id="aiPlayerSelect" class="ai-select">
+            <option value="0">Help Player 1</option>
+            <option value="1">Help Player 2</option>
+          </select>
+        </div>
+        <div id="aiSuggestion" class="ai-suggestion">
+          <h4>AI Suggestion</h4>
+          <p id="aiMove">Enable AI features to get suggestions</p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <div id="howToPlayModal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="closeHowToPlay">&times;</span>
+      <h2>How to Play UNO</h2>
+      <ol>
+        <li>Each player starts with 7 cards. The rest form the draw deck.</li>
+        <li>On your turn, play a card matching the color or value of the top discard, or play a Wild card.</li>
+        <li>If you can't play, draw a card. If playable, you may play it immediately.</li>
+        <li>Special cards: Skip (skip next player), Reverse (reverse turn order), Draw Two (+2 to next player), Wild (change color), Wild Draw Four (+4 and change color).</li>
+        <li>First player to have no cards wins!</li>
+      </ol>
+      <p>Click on a card in your hand to select it, then click 'Play Selected'.</p>
+    </div>
+  </div>
+  <script src="uno.js"></script>
+</body>
+</html> 
