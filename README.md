@@ -1,4 +1,4 @@
-<![CDATA[<div align="center">
+<div align="center">
 
 # 🎴 UNO — 2-Player Browser Game
 
@@ -534,4 +534,3 @@ Made with ❤️ and vanilla JavaScript
 ⭐ **Star this repo if you enjoyed the game!** ⭐
 
 </div>
-]]>
